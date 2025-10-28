@@ -30,37 +30,77 @@ A Python terminal-based tool for resetting Cursor and Windsurf application data,
    ```
 
 3. **Run the tool**
+   
+   **Linux/macOS:**
    ```bash
    python main.py
+   ```
+   
+   **Windows (Command Prompt):**
+   ```cmd
+   run.bat
+   ```
+   
+   **Windows (PowerShell):**
+   ```powershell
+   .\run.ps1
    ```
 
 ## 🚀 Usage
 
 ### Interactive Mode (Recommended)
 Simply run the tool without arguments for an interactive experience:
+
+**Linux/macOS:**
 ```bash
 python main.py
+```
+
+**Windows:**
+```cmd
+run.bat
+```
+or
+```powershell
+.\run.ps1
 ```
 
 ### Command Line Options
 
 #### Discover Applications
+**Linux/macOS:**
 ```bash
 python main.py discover
 ```
+**Windows:**
+```cmd
+run.bat discover
+```
 
 #### Clean Specific Application
+**Linux/macOS:**
 ```bash
 python main.py clean cursor
 python main.py clean windsurf
 ```
+**Windows:**
+```cmd
+run.bat clean cursor
+run.bat clean windsurf
+```
 
 #### Clean All Applications
+**Linux/macOS:**
 ```bash
 python main.py clean-all
 ```
+**Windows:**
+```cmd
+run.bat clean-all
+```
 
 #### Additional Options
+**Linux/macOS:**
 ```bash
 python main.py --help                    # Show help
 python main.py --version                 # Show version
@@ -70,12 +110,25 @@ python main.py clean cursor --no-confirm # Skip confirmation
 python main.py clean windsurf --no-confirm  # Skip confirmation
 ```
 
+**Windows:**
+```cmd
+run.bat help                             # Show help
+```
+
 ### Usage Steps
-1. Run the tool in interactive mode: `python main.py`
+1. **Run the tool in interactive mode:**
+   - Linux/macOS: `python main.py`
+   - Windows: Double-click `run.bat` or run `run.bat` in Command Prompt
 2. The tool will automatically detect installed applications
 3. Select the applications to reset from the numbered list
 4. Confirm the operation when prompted
 5. Wait for completion and check the backup location
+
+### Windows Users
+For Windows users, the batch files provide additional convenience:
+- **run.bat**: Works with Command Prompt, automatically installs dependencies
+- **run.ps1**: PowerShell version with colored output and better error handling
+- Both files can be double-clicked or run from their respective terminals
 
 ## 🛠️ Technical Details
 
@@ -85,6 +138,8 @@ cursor-windsurf-reset-tool/
 ├── main.py                 # Main program entry point
 ├── requirements.txt        # Python dependencies
 ├── reset_config.json       # Configuration file
+├── run.bat                 # Windows batch file
+├── run.ps1                 # Windows PowerShell script
 ├── src/
 │   ├── __init__.py        # Package initialization
 │   ├── config.py          # Configuration management
